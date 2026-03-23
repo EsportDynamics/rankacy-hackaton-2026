@@ -1,0 +1,3716 @@
+{
+  "constraints": [],
+  "generated_on": "2026-02-11",
+  "identity": {
+    "location": "/storage1/public/delta_tables/bronze/ticks_bronze",
+    "name": "ticks_bronze",
+    "version": 143
+  },
+  "keys_hints": {
+    "basis": "sample_only",
+    "confidence": "low",
+    "possible_primary_keys": [
+      "leader_honors",
+      "rank_if_tie",
+      "active_weapon_original_owner",
+      "Y",
+      "pitch",
+      "rank_if_loss",
+      "view_offset_z",
+      "rank",
+      "Z",
+      "rank_if_win",
+      "ping",
+      "X",
+      "comp_wins",
+      "steamid",
+      "friendly_honors",
+      "yaw",
+      "teacher_honors",
+      "name"
+    ]
+  },
+  "lineage": {
+    "delta_history": [
+      {
+        "engineInfo": "Apache-Spark/4.0.1 Delta-Lake/4.0.1",
+        "isBlindAppend": true,
+        "isolationLevel": "SnapshotIsolation",
+        "operation": "VACUUM END",
+        "operationMetrics": {
+          "numDeletedFiles": "3320",
+          "numVacuumedDirectories": "30"
+        },
+        "operationParameters": {
+          "status": "COMPLETED"
+        },
+        "readVersion": 142,
+        "timestamp": 1770626860973,
+        "txnId": "8f810020-6ca8-401e-888a-33b52703285d",
+        "version": 143
+      }
+    ],
+    "delta_metadata": {
+      "delta.deletedFileRetentionDuration": "interval 3 days",
+      "delta.logRetentionDuration": "interval 3 days"
+    },
+    "delta_version": 143,
+    "location": "/storage1/public/delta_tables/bronze/ticks_bronze"
+  },
+  "notes": [],
+  "partitioning": [
+    "datetime_creation"
+  ],
+  "quality": {
+    "missingness_sample": {},
+    "notes": [
+      "High cardinality identifier-like column: steamid"
+    ],
+    "sample_min_max": {
+      "3k_rounds_total": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "4k_rounds_total": {
+        "max": 6,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "X": {
+        "max": 830.0986328125,
+        "min": -776.845703125,
+        "source": "sample"
+      },
+      "Y": {
+        "max": 2480.5537109375,
+        "min": -834.41015625,
+        "source": "sample"
+      },
+      "Z": {
+        "max": 126.2763671875,
+        "min": -121.076171875,
+        "source": "sample"
+      },
+      "ace_rounds_total": {
+        "max": 4,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "active_weapon_ammo": {
+        "max": 151,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "active_weapon_original_owner": {
+        "max": 76561199557086321,
+        "min": 76561197987378983,
+        "source": "sample"
+      },
+      "aim_punch_angle_vel_x": {
+        "max": 0.0,
+        "min": -13.007129669189453,
+        "source": "sample"
+      },
+      "aim_punch_angle_vel_y": {
+        "max": 0.0,
+        "min": -8.723845481872559,
+        "source": "sample"
+      },
+      "aim_punch_angle_vel_z": {
+        "max": 0.0,
+        "min": 0.0,
+        "source": "sample"
+      },
+      "aim_punch_angle_x": {
+        "max": 0.0,
+        "min": -50.1278190612793,
+        "source": "sample"
+      },
+      "aim_punch_angle_y": {
+        "max": 0.0011186616029590368,
+        "min": 0.0,
+        "source": "sample"
+      },
+      "aim_punch_angle_z": {
+        "max": 37.5955924987793,
+        "min": 0.0,
+        "source": "sample"
+      },
+      "alive_time_total": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "armor_value": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "assists_this_round": {
+        "max": 5,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "assists_total": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "balance": {
+        "max": 16000,
+        "min": 14200,
+        "source": "sample"
+      },
+      "buttons": {
+        "max": 2059,
+        "min": 0,
+        "source": "sample"
+      },
+      "cash_earned_this_round": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "cash_earned_total": {
+        "max": 759350,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "cash_spent_this_round": {
+        "max": 1800,
+        "min": 0,
+        "source": "sample"
+      },
+      "comp_rank_type": {
+        "max": 11,
+        "min": 11,
+        "source": "sample"
+      },
+      "comp_wins": {
+        "max": 149,
+        "min": 7,
+        "source": "sample"
+      },
+      "crouch_state": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "ct_cant_buy": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "ct_losing_streak": {
+        "max": 13,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "ct_timeout_remaining": {
+        "max": 31.0,
+        "min": 31.0,
+        "source": "sample"
+      },
+      "current_equip_value": {
+        "max": 600,
+        "min": 200,
+        "source": "sample"
+      },
+      "damage_this_round": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "damage_total": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "death_time": {
+        "max": -1,
+        "min": -1,
+        "source": "sample"
+      },
+      "deaths_this_round": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "deaths_total": {
+        "max": 2,
+        "min": 0,
+        "source": "sample"
+      },
+      "demo_id": {
+        "max": "fffae4cb-f8fa-4572-99ac-8f57b57b\u007f",
+        "min": "000f539b-945b-4bae-9a65-a40ae5e5",
+        "source": "global_metadata"
+      },
+      "duck_amount": {
+        "max": 0.0,
+        "min": 0.0,
+        "source": "sample"
+      },
+      "ducking": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "enemies_flashed_this_round": {
+        "max": 16,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "enemies_flashed_total": {
+        "max": 59,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "equipment_value_this_round": {
+        "max": 8800,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "equipment_value_total": {
+        "max": 175450,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "flash_duration": {
+        "max": 0.0,
+        "min": 0.0,
+        "source": "sample"
+      },
+      "flash_max_alpha": {
+        "max": 0.0,
+        "min": 0.0,
+        "source": "sample"
+      },
+      "fov": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "friendly_honors": {
+        "max": 49,
+        "min": 8,
+        "source": "sample"
+      },
+      "game_phase": {
+        "max": 2,
+        "min": 2,
+        "source": "sample"
+      },
+      "game_start_time": {
+        "max": 1.390625,
+        "min": 1.390625,
+        "source": "sample"
+      },
+      "gametime": {
+        "max": 65.53125,
+        "min": 65.53125,
+        "source": "sample"
+      },
+      "has_buy_zone": {
+        "max": true,
+        "min": true,
+        "source": "sample"
+      },
+      "has_defuser": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "has_helmet": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "headshot_kills_this_round": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "headshot_kills_total": {
+        "max": 42,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "health": {
+        "max": 100,
+        "min": 100,
+        "source": "sample"
+      },
+      "holding_look_at_weapon": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "i_bomb_site?": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "in_bomb_zone": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "in_buy_zone": {
+        "max": true,
+        "min": false,
+        "source": "sample"
+      },
+      "in_crouch": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "in_duck_jump": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "in_no_defuse_area": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "is_alive": {
+        "max": true,
+        "min": true,
+        "source": "sample"
+      },
+      "is_bomb_dropped": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "is_bomb_planted": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "is_burst_mode": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "is_coach_team": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "is_connected": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "is_ct_timeout": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "is_defusing": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "is_freeze_period": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "is_game_restart?": {
+        "max": true,
+        "min": true,
+        "source": "sample"
+      },
+      "is_in_reload": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "is_left_handed": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "is_match_started": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "is_matchmaking": {
+        "max": true,
+        "min": true,
+        "source": "sample"
+      },
+      "is_silencer_on": {
+        "max": true,
+        "min": false,
+        "source": "sample"
+      },
+      "is_technical_timeout": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "is_terrorist_timeout": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "is_waiting_for_resume": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "is_walking": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "is_warmup_period": {
+        "max": true,
+        "min": true,
+        "source": "sample"
+      },
+      "item_def_idx": {
+        "max": 526,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "kill_reward_this_round": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "kill_reward_total": {
+        "max": 21000,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "kills_this_round": {
+        "max": 5,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "kills_total": {
+        "max": 57,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "leader_honors": {
+        "max": 42,
+        "min": 5,
+        "source": "sample"
+      },
+      "live_time_this_round": {
+        "max": 274,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "looking_at_weapon": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "match_end_count": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "match_making_mode": {
+        "max": 1,
+        "min": 1,
+        "source": "global_metadata"
+      },
+      "match_start_time": {
+        "max": 1.0,
+        "min": 1.0,
+        "source": "sample"
+      },
+      "money_saved_this_round": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "money_saved_total": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "moved_since_spawn": {
+        "max": true,
+        "min": false,
+        "source": "sample"
+      },
+      "mvps": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "next_attack_time": {
+        "max": 0.0,
+        "min": 0.0,
+        "source": "sample"
+      },
+      "ping": {
+        "max": 63,
+        "min": 35,
+        "source": "sample"
+      },
+      "pitch": {
+        "max": 3.5245513916015625,
+        "min": -1.44744873046875,
+        "source": "sample"
+      },
+      "player_color": {
+        "max": 3,
+        "min": 1,
+        "source": "sample"
+      },
+      "player_state": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "rank": {
+        "max": 14879,
+        "min": 0,
+        "source": "sample"
+      },
+      "rank_if_loss": {
+        "max": 14326,
+        "min": 0,
+        "source": "sample"
+      },
+      "rank_if_tie": {
+        "max": 14935,
+        "min": 0,
+        "source": "sample"
+      },
+      "rank_if_win": {
+        "max": 14987,
+        "min": 0,
+        "source": "sample"
+      },
+      "restart_round_time": {
+        "max": 66.53125,
+        "min": 66.53125,
+        "source": "sample"
+      },
+      "resume_zoom": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "round_end_count": {
+        "max": 1,
+        "min": 1,
+        "source": "sample"
+      },
+      "round_in_progress": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "round_start_count": {
+        "max": 1,
+        "min": 1,
+        "source": "sample"
+      },
+      "round_start_equip_value": {
+        "max": 200,
+        "min": 200,
+        "source": "sample"
+      },
+      "round_start_time": {
+        "max": 3.390625,
+        "min": 3.390625,
+        "source": "sample"
+      },
+      "round_win_reason": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "round_win_status": {
+        "max": 3,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "rounds_played_this_phase": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "score": {
+        "max": 12,
+        "min": 0,
+        "source": "sample"
+      },
+      "shots_fired": {
+        "max": 5,
+        "min": 0,
+        "source": "sample"
+      },
+      "spawn_time": {
+        "max": 62,
+        "min": -1,
+        "source": "sample"
+      },
+      "stamina": {
+        "max": 0.0,
+        "min": 0.0,
+        "source": "sample"
+      },
+      "start_balance": {
+        "max": 16000,
+        "min": 14300,
+        "source": "sample"
+      },
+      "steamid": {
+        "max": 76561199557086321,
+        "min": 76561197987378983,
+        "source": "sample"
+      },
+      "t_losing_streak": {
+        "max": 1,
+        "min": 1,
+        "source": "sample"
+      },
+      "teacher_honors": {
+        "max": 45,
+        "min": 4,
+        "source": "sample"
+      },
+      "team_num": {
+        "max": 3,
+        "min": 2,
+        "source": "sample"
+      },
+      "team_rounds_total": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "team_score_first_half": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "team_score_second_half": {
+        "max": 11,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "team_surrendered": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "terrorist_cant_buy": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "terrorist_timeout_remaining": {
+        "max": 31.0,
+        "min": 31.0,
+        "source": "sample"
+      },
+      "tick": {
+        "max": 233646,
+        "min": 1,
+        "source": "global_metadata"
+      },
+      "time": {
+        "max": 0.0,
+        "min": 0.0,
+        "source": "sample"
+      },
+      "total_ammo_left": {
+        "max": 300,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "total_cash_spent": {
+        "max": 1800,
+        "min": 0,
+        "source": "sample"
+      },
+      "total_rounds_played": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "utility_damage_this_round": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "utility_damage_total": {
+        "max": 766,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "velocity_X": {
+        "max": 1048574.0,
+        "min": -1124158.0,
+        "source": "global_metadata"
+      },
+      "velocity_Y": {
+        "max": 1048574.0,
+        "min": -1102526.0,
+        "source": "global_metadata"
+      },
+      "velocity_Z": {
+        "max": 1056274.0,
+        "min": -64634.0,
+        "source": "global_metadata"
+      },
+      "view_offset_x": {
+        "max": 0.0,
+        "min": -0.06256103515625,
+        "source": "sample"
+      },
+      "view_offset_y": {
+        "max": 0.0,
+        "min": -0.06256103515625,
+        "source": "sample"
+      },
+      "view_offset_z": {
+        "max": 63.21392822265625,
+        "min": 55.16033172607422,
+        "source": "sample"
+      },
+      "viewmodel_fov": {
+        "max": 60.0,
+        "min": 60.0,
+        "source": "sample"
+      },
+      "viewmodel_offset_x": {
+        "max": 2.5,
+        "min": 1.0,
+        "source": "sample"
+      },
+      "viewmodel_offset_y": {
+        "max": 2.0,
+        "min": 0.0,
+        "source": "sample"
+      },
+      "viewmodel_offset_z": {
+        "max": -1.0,
+        "min": -2.0,
+        "source": "sample"
+      },
+      "wait_for_no_attack": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "warmup_period_end": {
+        "max": 65.53125,
+        "min": 65.53125,
+        "source": "sample"
+      },
+      "warmup_period_start": {
+        "max": 50.53125,
+        "min": 50.53125,
+        "source": "sample"
+      },
+      "which_bomb_zone": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      },
+      "yaw": {
+        "max": 34.410888671875,
+        "min": -152.41195678710938,
+        "source": "sample"
+      },
+      "zoom_level": {
+        "max": 0,
+        "min": 0,
+        "source": "sample"
+      }
+    }
+  },
+  "sampling": {
+    "method": "head",
+    "redaction": true,
+    "rows_requested": 5,
+    "rows_returned": 5,
+    "sample_rows": [
+      {
+        "3k_rounds_total": 0,
+        "4k_rounds_total": 0,
+        "X": 334.369140625,
+        "Y": 2433.7333984375,
+        "Z": -120.3623046875,
+        "ace_rounds_total": 0,
+        "active_weapon_ammo": 13,
+        "active_weapon_original_owner": 76561199557086321,
+        "aim_punch_angle_vel_x": 0.0,
+        "aim_punch_angle_vel_y": 0.0,
+        "aim_punch_angle_vel_z": 0.0,
+        "aim_punch_angle_x": -50.1278190612793,
+        "aim_punch_angle_y": 0.0011186616029590368,
+        "aim_punch_angle_z": 37.5955924987793,
+        "alive_time_total": 0,
+        "armor_value": 0,
+        "assists_this_round": 0,
+        "assists_total": 0,
+        "balance": 16000,
+        "buttons": 0,
+        "cash_earned_this_round": 0,
+        "cash_earned_total": 0,
+        "cash_spent_this_round": 0,
+        "comp_rank_type": 11,
+        "comp_wins": 85,
+        "crouch_state": 0,
+        "ct_cant_buy": false,
+        "ct_losing_streak": 1,
+        "ct_timeout_remaining": 31.0,
+        "current_equip_value": 200,
+        "damage_this_round": 0,
+        "damage_total": 0,
+        "death_time": -1,
+        "deaths_this_round": 0,
+        "deaths_total": 0,
+        "demo_id": "[REDACTED_ID]",
+        "duck_amount": 0.0,
+        "ducking": false,
+        "enemies_flashed_this_round": 0,
+        "enemies_flashed_total": 0,
+        "equipment_value_this_round": 0,
+        "equipment_value_total": 0,
+        "flash_duration": 0.0,
+        "flash_max_alpha": 0.0,
+        "fov": 0,
+        "friendly_honors": 11,
+        "game_phase": 2,
+        "game_start_time": 1.390625,
+        "gametime": 65.53125,
+        "has_buy_zone": true,
+        "has_defuser": false,
+        "has_helmet": false,
+        "headshot_kills_this_round": 0,
+        "headshot_kills_total": 0,
+        "health": 100,
+        "holding_look_at_weapon": false,
+        "i_bomb_site?": 0,
+        "in_bomb_zone": false,
+        "in_buy_zone": true,
+        "in_crouch": false,
+        "in_duck_jump": false,
+        "in_no_defuse_area": false,
+        "inventory": [
+          42,
+          61
+        ],
+        "is_alive": true,
+        "is_bomb_dropped": false,
+        "is_bomb_planted": false,
+        "is_burst_mode": false,
+        "is_coach_team": 0,
+        "is_connected": 0,
+        "is_ct_timeout": false,
+        "is_defusing": false,
+        "is_freeze_period": false,
+        "is_game_restart?": true,
+        "is_in_reload": false,
+        "is_left_handed": false,
+        "is_match_started": false,
+        "is_matchmaking": true,
+        "is_silencer_on": true,
+        "is_technical_timeout": false,
+        "is_terrorist_timeout": false,
+        "is_waiting_for_resume": false,
+        "is_walking": false,
+        "is_warmup_period": true,
+        "item_def_idx": 61,
+        "kill_reward_this_round": 0,
+        "kill_reward_total": 0,
+        "kills_this_round": 0,
+        "kills_total": 0,
+        "last_place_name": "CTSpawn",
+        "leader_honors": 10,
+        "live_time_this_round": 0,
+        "looking_at_weapon": false,
+        "match_end_count": 0,
+        "match_making_mode": 1,
+        "match_start_time": 1.0,
+        "money_saved_this_round": 0,
+        "money_saved_total": 0,
+        "moved_since_spawn": false,
+        "mvps": 0,
+        "name": "Azazel",
+        "next_attack_time": 0.0,
+        "ping": 35,
+        "pitch": -0.0171661376953125,
+        "player_color": 2,
+        "player_state": 0,
+        "rank": 12993,
+        "rank_if_loss": 12651,
+        "rank_if_tie": 13054,
+        "rank_if_win": 13343,
+        "restart_round_time": 66.53125,
+        "resume_zoom": false,
+        "round_end_count": 1,
+        "round_in_progress": false,
+        "round_start_count": 1,
+        "round_start_equip_value": 200,
+        "round_start_time": 3.390625,
+        "round_win_reason": 0,
+        "round_win_status": 0,
+        "rounds_played_this_phase": 0,
+        "score": 0,
+        "shots_fired": 0,
+        "spawn_time": -1,
+        "stamina": 0.0,
+        "start_balance": 16000,
+        "steamid": 76561199557086321,
+        "t_losing_streak": 1,
+        "teacher_honors": 10,
+        "team_num": 3,
+        "team_rounds_total": 0,
+        "team_score_first_half": 0,
+        "team_score_second_half": 0,
+        "team_surrendered": false,
+        "terrorist_cant_buy": false,
+        "terrorist_timeout_remaining": 31.0,
+        "tick": 1,
+        "time": 0.0,
+        "total_ammo_left": 24,
+        "total_cash_spent": 0,
+        "total_rounds_played": 0,
+        "utility_damage_this_round": 0,
+        "utility_damage_total": 0,
+        "velocity_X": 0.0,
+        "velocity_Y": 0.0,
+        "velocity_Z": 0.0,
+        "view_offset_x": -0.06256103515625,
+        "view_offset_y": -0.06256103515625,
+        "view_offset_z": 63.21392822265625,
+        "viewmodel_fov": 60.0,
+        "viewmodel_offset_x": 2.5,
+        "viewmodel_offset_y": 0.0,
+        "viewmodel_offset_z": -2.0,
+        "wait_for_no_attack": false,
+        "warmup_period_end": 65.53125,
+        "warmup_period_start": 50.53125,
+        "which_bomb_zone": 0,
+        "yaw": -129.99984741210938,
+        "zoom_level": 0
+      },
+      {
+        "3k_rounds_total": 0,
+        "4k_rounds_total": 0,
+        "X": 258.1591796875,
+        "Y": 2480.5537109375,
+        "Z": -121.076171875,
+        "ace_rounds_total": 0,
+        "active_weapon_ammo": 13,
+        "active_weapon_original_owner": 76561198224452432,
+        "aim_punch_angle_vel_x": 0.0,
+        "aim_punch_angle_vel_y": 0.0,
+        "aim_punch_angle_vel_z": 0.0,
+        "aim_punch_angle_x": 0.0,
+        "aim_punch_angle_y": 0.0,
+        "aim_punch_angle_z": 0.0,
+        "alive_time_total": 0,
+        "armor_value": 0,
+        "assists_this_round": 0,
+        "assists_total": 0,
+        "balance": 14300,
+        "buttons": 0,
+        "cash_earned_this_round": 0,
+        "cash_earned_total": 0,
+        "cash_spent_this_round": 1700,
+        "comp_rank_type": 11,
+        "comp_wins": 77,
+        "crouch_state": 0,
+        "ct_cant_buy": false,
+        "ct_losing_streak": 1,
+        "ct_timeout_remaining": 31.0,
+        "current_equip_value": 200,
+        "damage_this_round": 0,
+        "damage_total": 0,
+        "death_time": -1,
+        "deaths_this_round": 0,
+        "deaths_total": 1,
+        "demo_id": "[REDACTED_ID]",
+        "duck_amount": 0.0,
+        "ducking": false,
+        "enemies_flashed_this_round": 0,
+        "enemies_flashed_total": 0,
+        "equipment_value_this_round": 0,
+        "equipment_value_total": 0,
+        "flash_duration": 0.0,
+        "flash_max_alpha": 0.0,
+        "fov": 0,
+        "friendly_honors": 10,
+        "game_phase": 2,
+        "game_start_time": 1.390625,
+        "gametime": 65.53125,
+        "has_buy_zone": true,
+        "has_defuser": false,
+        "has_helmet": false,
+        "headshot_kills_this_round": 0,
+        "headshot_kills_total": 6,
+        "health": 100,
+        "holding_look_at_weapon": false,
+        "i_bomb_site?": 0,
+        "in_bomb_zone": false,
+        "in_buy_zone": true,
+        "in_crouch": false,
+        "in_duck_jump": false,
+        "in_no_defuse_area": false,
+        "inventory": [
+          42,
+          61
+        ],
+        "is_alive": true,
+        "is_bomb_dropped": false,
+        "is_bomb_planted": false,
+        "is_burst_mode": false,
+        "is_coach_team": 0,
+        "is_connected": 0,
+        "is_ct_timeout": false,
+        "is_defusing": false,
+        "is_freeze_period": false,
+        "is_game_restart?": true,
+        "is_in_reload": false,
+        "is_left_handed": false,
+        "is_match_started": false,
+        "is_matchmaking": true,
+        "is_silencer_on": true,
+        "is_technical_timeout": false,
+        "is_terrorist_timeout": false,
+        "is_waiting_for_resume": false,
+        "is_walking": false,
+        "is_warmup_period": true,
+        "item_def_idx": 61,
+        "kill_reward_this_round": 0,
+        "kill_reward_total": 0,
+        "kills_this_round": 0,
+        "kills_total": 6,
+        "last_place_name": "CTSpawn",
+        "leader_honors": 14,
+        "live_time_this_round": 0,
+        "looking_at_weapon": false,
+        "match_end_count": 0,
+        "match_making_mode": 1,
+        "match_start_time": 1.0,
+        "money_saved_this_round": 0,
+        "money_saved_total": 0,
+        "moved_since_spawn": false,
+        "mvps": 0,
+        "name": "Save.Mazaalai",
+        "next_attack_time": 0.0,
+        "ping": 63,
+        "pitch": 0.0,
+        "player_color": 3,
+        "player_state": 0,
+        "rank": 13092,
+        "rank_if_loss": 12724,
+        "rank_if_tie": 13148,
+        "rank_if_win": 13457,
+        "restart_round_time": 66.53125,
+        "resume_zoom": false,
+        "round_end_count": 1,
+        "round_in_progress": false,
+        "round_start_count": 1,
+        "round_start_equip_value": 200,
+        "round_start_time": 3.390625,
+        "round_win_reason": 0,
+        "round_win_status": 0,
+        "rounds_played_this_phase": 0,
+        "score": 12,
+        "shots_fired": 0,
+        "spawn_time": 58,
+        "stamina": 0.0,
+        "start_balance": 14300,
+        "steamid": 76561198224452432,
+        "t_losing_streak": 1,
+        "teacher_honors": 9,
+        "team_num": 3,
+        "team_rounds_total": 0,
+        "team_score_first_half": 0,
+        "team_score_second_half": 0,
+        "team_surrendered": false,
+        "terrorist_cant_buy": false,
+        "terrorist_timeout_remaining": 31.0,
+        "tick": 1,
+        "time": 0.0,
+        "total_ammo_left": 24,
+        "total_cash_spent": 1700,
+        "total_rounds_played": 0,
+        "utility_damage_this_round": 0,
+        "utility_damage_total": 0,
+        "velocity_X": 0.0,
+        "velocity_Y": 0.0,
+        "velocity_Z": 0.0,
+        "view_offset_x": 0.0,
+        "view_offset_y": 0.0,
+        "view_offset_z": 62.52276611328125,
+        "viewmodel_fov": 60.0,
+        "viewmodel_offset_x": 2.5,
+        "viewmodel_offset_y": 0.0,
+        "viewmodel_offset_z": -1.5,
+        "wait_for_no_attack": false,
+        "warmup_period_end": 65.53125,
+        "warmup_period_start": 50.53125,
+        "which_bomb_zone": 0,
+        "yaw": -67.5,
+        "zoom_level": 0
+      },
+      {
+        "3k_rounds_total": 0,
+        "4k_rounds_total": 0,
+        "X": 830.0986328125,
+        "Y": 2189.5576171875,
+        "Z": -34.53515625,
+        "ace_rounds_total": 0,
+        "active_weapon_ammo": 0,
+        "active_weapon_original_owner": 76561199438427648,
+        "aim_punch_angle_vel_x": 0.0,
+        "aim_punch_angle_vel_y": 0.0,
+        "aim_punch_angle_vel_z": 0.0,
+        "aim_punch_angle_x": 0.0,
+        "aim_punch_angle_y": 0.0,
+        "aim_punch_angle_z": 0.0,
+        "alive_time_total": 0,
+        "armor_value": 0,
+        "assists_this_round": 0,
+        "assists_total": 0,
+        "balance": 16000,
+        "buttons": 2059,
+        "cash_earned_this_round": 0,
+        "cash_earned_total": 0,
+        "cash_spent_this_round": 0,
+        "comp_rank_type": 11,
+        "comp_wins": 149,
+        "crouch_state": 0,
+        "ct_cant_buy": false,
+        "ct_losing_streak": 1,
+        "ct_timeout_remaining": 31.0,
+        "current_equip_value": 200,
+        "damage_this_round": 0,
+        "damage_total": 0,
+        "death_time": -1,
+        "deaths_this_round": 0,
+        "deaths_total": 1,
+        "demo_id": "[REDACTED_ID]",
+        "duck_amount": 0.0,
+        "ducking": false,
+        "enemies_flashed_this_round": 0,
+        "enemies_flashed_total": 0,
+        "equipment_value_this_round": 0,
+        "equipment_value_total": 0,
+        "flash_duration": 0.0,
+        "flash_max_alpha": 0.0,
+        "fov": 0,
+        "friendly_honors": 12,
+        "game_phase": 2,
+        "game_start_time": 1.390625,
+        "gametime": 65.53125,
+        "has_buy_zone": true,
+        "has_defuser": false,
+        "has_helmet": false,
+        "headshot_kills_this_round": 0,
+        "headshot_kills_total": 1,
+        "health": 100,
+        "holding_look_at_weapon": false,
+        "i_bomb_site?": 0,
+        "in_bomb_zone": false,
+        "in_buy_zone": false,
+        "in_crouch": false,
+        "in_duck_jump": false,
+        "in_no_defuse_area": false,
+        "inventory": [
+          515,
+          61
+        ],
+        "is_alive": true,
+        "is_bomb_dropped": false,
+        "is_bomb_planted": false,
+        "is_burst_mode": false,
+        "is_coach_team": 0,
+        "is_connected": 0,
+        "is_ct_timeout": false,
+        "is_defusing": false,
+        "is_freeze_period": false,
+        "is_game_restart?": true,
+        "is_in_reload": false,
+        "is_left_handed": false,
+        "is_match_started": false,
+        "is_matchmaking": true,
+        "is_silencer_on": false,
+        "is_technical_timeout": false,
+        "is_terrorist_timeout": false,
+        "is_waiting_for_resume": false,
+        "is_walking": false,
+        "is_warmup_period": true,
+        "item_def_idx": 515,
+        "kill_reward_this_round": 0,
+        "kill_reward_total": 0,
+        "kills_this_round": 0,
+        "kills_total": 1,
+        "last_place_name": "UnderA",
+        "leader_honors": 6,
+        "live_time_this_round": 0,
+        "looking_at_weapon": false,
+        "match_end_count": 0,
+        "match_making_mode": 1,
+        "match_start_time": 1.0,
+        "money_saved_this_round": 0,
+        "money_saved_total": 0,
+        "moved_since_spawn": true,
+        "mvps": 0,
+        "name": "YG VAN",
+        "next_attack_time": 0.0,
+        "ping": 36,
+        "pitch": -1.44744873046875,
+        "player_color": 1,
+        "player_state": 0,
+        "rank": 14879,
+        "rank_if_loss": 14326,
+        "rank_if_tie": 14935,
+        "rank_if_win": 14987,
+        "restart_round_time": 66.53125,
+        "resume_zoom": false,
+        "round_end_count": 1,
+        "round_in_progress": false,
+        "round_start_count": 1,
+        "round_start_equip_value": 200,
+        "round_start_time": 3.390625,
+        "round_win_reason": 0,
+        "round_win_status": 0,
+        "rounds_played_this_phase": 0,
+        "score": 2,
+        "shots_fired": 0,
+        "spawn_time": 62,
+        "stamina": 0.0,
+        "start_balance": 16000,
+        "steamid": 76561199438427648,
+        "t_losing_streak": 1,
+        "teacher_honors": 6,
+        "team_num": 3,
+        "team_rounds_total": 0,
+        "team_score_first_half": 0,
+        "team_score_second_half": 0,
+        "team_surrendered": false,
+        "terrorist_cant_buy": false,
+        "terrorist_timeout_remaining": 31.0,
+        "tick": 1,
+        "time": 0.0,
+        "total_ammo_left": 1,
+        "total_cash_spent": 0,
+        "total_rounds_played": 0,
+        "utility_damage_this_round": 0,
+        "utility_damage_total": 0,
+        "velocity_X": 0.0,
+        "velocity_Y": 0.0,
+        "velocity_Z": 0.0,
+        "view_offset_x": 0.0,
+        "view_offset_y": 0.0,
+        "view_offset_z": 55.16033172607422,
+        "viewmodel_fov": 60.0,
+        "viewmodel_offset_x": 2.5,
+        "viewmodel_offset_y": 0.0,
+        "viewmodel_offset_z": -1.5,
+        "wait_for_no_attack": false,
+        "warmup_period_end": 65.53125,
+        "warmup_period_start": 50.53125,
+        "which_bomb_zone": 0,
+        "yaw": -4.0587615966796875,
+        "zoom_level": 0
+      },
+      {
+        "3k_rounds_total": 0,
+        "4k_rounds_total": 0,
+        "X": -205.111328125,
+        "Y": -834.41015625,
+        "Z": 43.9970703125,
+        "ace_rounds_total": 0,
+        "active_weapon_ammo": 4,
+        "active_weapon_original_owner": 76561197987378983,
+        "aim_punch_angle_vel_x": -13.007129669189453,
+        "aim_punch_angle_vel_y": -8.723845481872559,
+        "aim_punch_angle_vel_z": 0.0,
+        "aim_punch_angle_x": 0.0,
+        "aim_punch_angle_y": 0.0,
+        "aim_punch_angle_z": 0.0,
+        "alive_time_total": 0,
+        "armor_value": 0,
+        "assists_this_round": 0,
+        "assists_total": 0,
+        "balance": 14200,
+        "buttons": 521,
+        "cash_earned_this_round": 0,
+        "cash_earned_total": 0,
+        "cash_spent_this_round": 1800,
+        "comp_rank_type": 11,
+        "comp_wins": 7,
+        "crouch_state": 0,
+        "ct_cant_buy": false,
+        "ct_losing_streak": 1,
+        "ct_timeout_remaining": 31.0,
+        "current_equip_value": 600,
+        "damage_this_round": 0,
+        "damage_total": 0,
+        "death_time": -1,
+        "deaths_this_round": 0,
+        "deaths_total": 2,
+        "demo_id": "[REDACTED_ID]",
+        "duck_amount": 0.0,
+        "ducking": false,
+        "enemies_flashed_this_round": 0,
+        "enemies_flashed_total": 0,
+        "equipment_value_this_round": 0,
+        "equipment_value_total": 0,
+        "flash_duration": 0.0,
+        "flash_max_alpha": 0.0,
+        "fov": 0,
+        "friendly_honors": 8,
+        "game_phase": 2,
+        "game_start_time": 1.390625,
+        "gametime": 65.53125,
+        "has_buy_zone": true,
+        "has_defuser": false,
+        "has_helmet": false,
+        "headshot_kills_this_round": 0,
+        "headshot_kills_total": 0,
+        "health": 100,
+        "holding_look_at_weapon": false,
+        "i_bomb_site?": 0,
+        "in_bomb_zone": false,
+        "in_buy_zone": false,
+        "in_crouch": false,
+        "in_duck_jump": false,
+        "in_no_defuse_area": false,
+        "inventory": [
+          59,
+          64
+        ],
+        "is_alive": true,
+        "is_bomb_dropped": false,
+        "is_bomb_planted": false,
+        "is_burst_mode": false,
+        "is_coach_team": 0,
+        "is_connected": 0,
+        "is_ct_timeout": false,
+        "is_defusing": false,
+        "is_freeze_period": false,
+        "is_game_restart?": true,
+        "is_in_reload": false,
+        "is_left_handed": false,
+        "is_match_started": false,
+        "is_matchmaking": true,
+        "is_silencer_on": false,
+        "is_technical_timeout": false,
+        "is_terrorist_timeout": false,
+        "is_waiting_for_resume": false,
+        "is_walking": false,
+        "is_warmup_period": true,
+        "item_def_idx": 64,
+        "kill_reward_this_round": 0,
+        "kill_reward_total": 0,
+        "kills_this_round": 0,
+        "kills_total": 0,
+        "last_place_name": "TSpawn",
+        "leader_honors": 5,
+        "live_time_this_round": 0,
+        "looking_at_weapon": false,
+        "match_end_count": 0,
+        "match_making_mode": 1,
+        "match_start_time": 1.0,
+        "money_saved_this_round": 0,
+        "money_saved_total": 0,
+        "moved_since_spawn": true,
+        "mvps": 0,
+        "name": "salim.shady",
+        "next_attack_time": 0.0,
+        "ping": 44,
+        "pitch": 3.5245513916015625,
+        "player_color": 1,
+        "player_state": 0,
+        "rank": 0,
+        "rank_if_loss": 0,
+        "rank_if_tie": 0,
+        "rank_if_win": 0,
+        "restart_round_time": 66.53125,
+        "resume_zoom": false,
+        "round_end_count": 1,
+        "round_in_progress": false,
+        "round_start_count": 1,
+        "round_start_equip_value": 200,
+        "round_start_time": 3.390625,
+        "round_win_reason": 0,
+        "round_win_status": 0,
+        "rounds_played_this_phase": 0,
+        "score": 0,
+        "shots_fired": 5,
+        "spawn_time": 58,
+        "stamina": 0.0,
+        "start_balance": 14800,
+        "steamid": 76561197987378983,
+        "t_losing_streak": 1,
+        "teacher_honors": 4,
+        "team_num": 2,
+        "team_rounds_total": 0,
+        "team_score_first_half": 0,
+        "team_score_second_half": 0,
+        "team_surrendered": false,
+        "terrorist_cant_buy": false,
+        "terrorist_timeout_remaining": 31.0,
+        "tick": 1,
+        "time": 0.0,
+        "total_ammo_left": 8,
+        "total_cash_spent": 1800,
+        "total_rounds_played": 0,
+        "utility_damage_this_round": 0,
+        "utility_damage_total": 0,
+        "velocity_X": 0.0,
+        "velocity_Y": 0.0,
+        "velocity_Z": 0.0,
+        "view_offset_x": -0.06256103515625,
+        "view_offset_y": 0.0,
+        "view_offset_z": 60.674373626708984,
+        "viewmodel_fov": 60.0,
+        "viewmodel_offset_x": 1.0,
+        "viewmodel_offset_y": 1.0,
+        "viewmodel_offset_z": -1.0,
+        "wait_for_no_attack": false,
+        "warmup_period_end": 65.53125,
+        "warmup_period_start": 50.53125,
+        "which_bomb_zone": 0,
+        "yaw": 34.410888671875,
+        "zoom_level": 0
+      },
+      {
+        "3k_rounds_total": 0,
+        "4k_rounds_total": 0,
+        "X": -776.845703125,
+        "Y": -727.8935546875,
+        "Z": 126.2763671875,
+        "ace_rounds_total": 0,
+        "active_weapon_ammo": 21,
+        "active_weapon_original_owner": 76561199044736700,
+        "aim_punch_angle_vel_x": 0.0,
+        "aim_punch_angle_vel_y": 0.0,
+        "aim_punch_angle_vel_z": 0.0,
+        "aim_punch_angle_x": 0.0,
+        "aim_punch_angle_y": 0.0,
+        "aim_punch_angle_z": 0.0,
+        "alive_time_total": 0,
+        "armor_value": 0,
+        "assists_this_round": 0,
+        "assists_total": 0,
+        "balance": 16000,
+        "buttons": 0,
+        "cash_earned_this_round": 0,
+        "cash_earned_total": 0,
+        "cash_spent_this_round": 0,
+        "comp_rank_type": 11,
+        "comp_wins": 52,
+        "crouch_state": 0,
+        "ct_cant_buy": false,
+        "ct_losing_streak": 1,
+        "ct_timeout_remaining": 31.0,
+        "current_equip_value": 200,
+        "damage_this_round": 0,
+        "damage_total": 0,
+        "death_time": -1,
+        "deaths_this_round": 0,
+        "deaths_total": 0,
+        "demo_id": "[REDACTED_ID]",
+        "duck_amount": 0.0,
+        "ducking": false,
+        "enemies_flashed_this_round": 0,
+        "enemies_flashed_total": 0,
+        "equipment_value_this_round": 0,
+        "equipment_value_total": 0,
+        "flash_duration": 0.0,
+        "flash_max_alpha": 0.0,
+        "fov": 0,
+        "friendly_honors": 49,
+        "game_phase": 2,
+        "game_start_time": 1.390625,
+        "gametime": 65.53125,
+        "has_buy_zone": true,
+        "has_defuser": false,
+        "has_helmet": false,
+        "headshot_kills_this_round": 0,
+        "headshot_kills_total": 0,
+        "health": 100,
+        "holding_look_at_weapon": false,
+        "i_bomb_site?": 0,
+        "in_bomb_zone": false,
+        "in_buy_zone": true,
+        "in_crouch": false,
+        "in_duck_jump": false,
+        "in_no_defuse_area": false,
+        "inventory": [
+          59,
+          4
+        ],
+        "is_alive": true,
+        "is_bomb_dropped": false,
+        "is_bomb_planted": false,
+        "is_burst_mode": false,
+        "is_coach_team": 0,
+        "is_connected": 0,
+        "is_ct_timeout": false,
+        "is_defusing": false,
+        "is_freeze_period": false,
+        "is_game_restart?": true,
+        "is_in_reload": false,
+        "is_left_handed": false,
+        "is_match_started": false,
+        "is_matchmaking": true,
+        "is_silencer_on": false,
+        "is_technical_timeout": false,
+        "is_terrorist_timeout": false,
+        "is_waiting_for_resume": false,
+        "is_walking": false,
+        "is_warmup_period": true,
+        "item_def_idx": 4,
+        "kill_reward_this_round": 0,
+        "kill_reward_total": 0,
+        "kills_this_round": 0,
+        "kills_total": 0,
+        "last_place_name": "TSpawn",
+        "leader_honors": 42,
+        "live_time_this_round": 0,
+        "looking_at_weapon": false,
+        "match_end_count": 0,
+        "match_making_mode": 1,
+        "match_start_time": 1.0,
+        "money_saved_this_round": 0,
+        "money_saved_total": 0,
+        "moved_since_spawn": true,
+        "mvps": 0,
+        "name": "SYNDICATE | \u041f\u0421\u0418\u0425",
+        "next_attack_time": 0.0,
+        "ping": 41,
+        "pitch": -0.0439453125,
+        "player_color": 3,
+        "player_state": 0,
+        "rank": 13408,
+        "rank_if_loss": 13295,
+        "rank_if_tie": 13353,
+        "rank_if_win": 13805,
+        "restart_round_time": 66.53125,
+        "resume_zoom": false,
+        "round_end_count": 1,
+        "round_in_progress": false,
+        "round_start_count": 1,
+        "round_start_equip_value": 200,
+        "round_start_time": 3.390625,
+        "round_win_reason": 0,
+        "round_win_status": 0,
+        "rounds_played_this_phase": 0,
+        "score": 0,
+        "shots_fired": 0,
+        "spawn_time": -1,
+        "stamina": 0.0,
+        "start_balance": 16000,
+        "steamid": 76561199044736700,
+        "t_losing_streak": 1,
+        "teacher_honors": 45,
+        "team_num": 2,
+        "team_rounds_total": 0,
+        "team_score_first_half": 0,
+        "team_score_second_half": 0,
+        "team_surrendered": false,
+        "terrorist_cant_buy": false,
+        "terrorist_timeout_remaining": 31.0,
+        "tick": 1,
+        "time": 0.0,
+        "total_ammo_left": 120,
+        "total_cash_spent": 0,
+        "total_rounds_played": 0,
+        "utility_damage_this_round": 0,
+        "utility_damage_total": 0,
+        "velocity_X": 0.0,
+        "velocity_Y": 0.0,
+        "velocity_Z": 0.0,
+        "view_offset_x": 0.0,
+        "view_offset_y": 0.0,
+        "view_offset_z": 58.660213470458984,
+        "viewmodel_fov": 60.0,
+        "viewmodel_offset_x": 2.5,
+        "viewmodel_offset_y": 2.0,
+        "viewmodel_offset_z": -2.0,
+        "wait_for_no_attack": false,
+        "warmup_period_end": 65.53125,
+        "warmup_period_start": 50.53125,
+        "which_bomb_zone": 0,
+        "yaw": -152.41195678710938,
+        "zoom_level": 0
+      }
+    ]
+  },
+  "schema": [
+    {
+      "description": null,
+      "name": "demo_id",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        "[REDACTED_ID]"
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Utf8>\n"
+    },
+    {
+      "description": null,
+      "name": "datetime_creation",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Utf8>\n"
+    },
+    {
+      "description": null,
+      "name": "tick",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        1
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "velocity_Z",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "velocity_Y",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "velocity_X",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "team_surrendered",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "total_ammo_left",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        1,
+        8,
+        24,
+        120
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "active_weapon_ammo",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0,
+        4,
+        13,
+        21
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "cash_earned_total",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "kill_reward_total",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "item_def_idx",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        4,
+        61,
+        64,
+        515
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "enemies_flashed_total",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "utility_damage_total",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "4k_rounds_total",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "equipment_value_total",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "headshot_kills_total",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0,
+        1,
+        6
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "kills_total",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0,
+        1,
+        6
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "equipment_value_this_round",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "enemies_flashed_this_round",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "assists_this_round",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "kills_this_round",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "ct_cant_buy",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "terrorist_cant_buy",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "round_win_status",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "ct_losing_streak",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        1
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "is_bomb_planted",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "is_bomb_dropped",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "ace_rounds_total",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "live_time_this_round",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "is_match_started",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "team_score_second_half",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "match_making_mode",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        1
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "is_matchmaking",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        true
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "mvps",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "has_defuser",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "alive_time_total",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "is_alive",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        true
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "3k_rounds_total",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "in_no_defuse_area",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "cash_spent_this_round",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0,
+        1700,
+        1800
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "in_crouch",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "time",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "aim_punch_angle_vel_x",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        -13.007129669189453,
+        0.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "round_start_equip_value",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        200
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "last_place_name",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        "CTSpawn",
+        "TSpawn",
+        "UnderA"
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Utf8>\n"
+    },
+    {
+      "description": null,
+      "name": "terrorist_timeout_remaining",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        31.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "flash_duration",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "aim_punch_angle_y",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0.0,
+        0.0011186616029590368
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "money_saved_this_round",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "armor_value",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "shots_fired",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0,
+        5
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "is_in_reload",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "viewmodel_offset_x",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        1.0,
+        2.5
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "leader_honors",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        5,
+        6,
+        10,
+        14,
+        42
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "which_bomb_zone",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "t_losing_streak",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        1
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "aim_punch_angle_z",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0.0,
+        37.5955924987793
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "i_bomb_site?",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "rank_if_tie",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0,
+        13054,
+        13148,
+        13353,
+        14935
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "active_weapon_original_owner",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        76561197987378983,
+        76561198224452432,
+        76561199044736700,
+        76561199438427648,
+        76561199557086321
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int64>\n"
+    },
+    {
+      "description": null,
+      "name": "health",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        100
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "spawn_time",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        -1,
+        58,
+        62
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "damage_this_round",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "viewmodel_fov",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        60.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "Y",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        -834.41015625,
+        -727.8935546875,
+        2189.5576171875,
+        2433.7333984375,
+        2480.5537109375
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "wait_for_no_attack",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "cash_earned_this_round",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "team_num",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        2,
+        3
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "pitch",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        -1.44744873046875,
+        -0.0439453125,
+        -0.0171661376953125,
+        0.0,
+        3.5245513916015625
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "team_score_first_half",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "view_offset_y",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        -0.06256103515625,
+        0.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "inventory",
+      "nested_fields": [
+        {
+          "description": null,
+          "name": "element",
+          "nested_fields": [],
+          "nullable": true,
+          "sample_values": [],
+          "sensitivity": null,
+          "stats": {},
+          "type": "arro3.core.DataType<Int32>\n"
+        }
+      ],
+      "nullable": true,
+      "sample_values": [
+        "[42, 61]",
+        "[515, 61]",
+        "[59, 4]",
+        "[59, 64]"
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<List(Field { name: \"element\", data_type: Int32, nullable: true, dict_id: 0, dict_is_ordered: false, metadata: {} })>\n"
+    },
+    {
+      "description": null,
+      "name": "rank_if_loss",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0,
+        12651,
+        12724,
+        13295,
+        14326
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "is_left_handed",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "headshot_kills_this_round",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "stamina",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "score",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0,
+        2,
+        12
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "assists_total",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "has_buy_zone",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        true
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "balance",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        14200,
+        14300,
+        16000
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "view_offset_z",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        55.16033172607422,
+        58.660213470458984,
+        60.674373626708984,
+        62.52276611328125,
+        63.21392822265625
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "total_cash_spent",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0,
+        1700,
+        1800
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "fov",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "restart_round_time",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        66.53125
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "current_equip_value",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        200,
+        600
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "start_balance",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        14300,
+        14800,
+        16000
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "round_in_progress",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "rank",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0,
+        12993,
+        13092,
+        13408,
+        14879
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "in_buy_zone",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false,
+        true
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "aim_punch_angle_vel_z",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "crouch_state",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "rounds_played_this_phase",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "Z",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        -121.076171875,
+        -120.3623046875,
+        -34.53515625,
+        43.9970703125,
+        126.2763671875
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "deaths_this_round",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "zoom_level",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "rank_if_win",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0,
+        13343,
+        13457,
+        13805,
+        14987
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "ping",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        35,
+        36,
+        41,
+        44,
+        63
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "money_saved_total",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "game_phase",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        2
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "deaths_total",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0,
+        1,
+        2
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "X",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        -776.845703125,
+        -205.111328125,
+        258.1591796875,
+        334.369140625,
+        830.0986328125
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "is_ct_timeout",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "player_state",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "in_duck_jump",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "is_connected",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "aim_punch_angle_x",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        -50.1278190612793,
+        0.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "comp_rank_type",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        11
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "is_defusing",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "kill_reward_this_round",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "view_offset_x",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        -0.06256103515625,
+        0.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "resume_zoom",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "death_time",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        -1
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "in_bomb_zone",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "comp_wins",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        7,
+        52,
+        77,
+        85,
+        149
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "viewmodel_offset_y",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "steamid",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        76561197987378983,
+        76561198224452432,
+        76561199044736700,
+        76561199438427648,
+        76561199557086321
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int64>\n"
+    },
+    {
+      "description": null,
+      "name": "aim_punch_angle_vel_y",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        -8.723845481872559,
+        0.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "ct_timeout_remaining",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        31.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "team_rounds_total",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "is_walking",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "player_color",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        1,
+        2,
+        3
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "damage_total",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "warmup_period_end",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        65.53125
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "is_coach_team",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "gametime",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        65.53125
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "looking_at_weapon",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "holding_look_at_weapon",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "has_helmet",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "friendly_honors",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        8,
+        10,
+        11,
+        12,
+        49
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "next_attack_time",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "game_start_time",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        1.390625
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "yaw",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        -152.41195678710938,
+        -129.99984741210938,
+        -67.5,
+        -4.0587615966796875,
+        34.410888671875
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "duck_amount",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "match_start_time",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        1.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "flash_max_alpha",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "round_start_count",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        1
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "teacher_honors",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        4,
+        6,
+        9,
+        10,
+        45
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "round_end_count",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        1
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "moved_since_spawn",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false,
+        true
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "round_win_reason",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "buttons",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0,
+        521,
+        2059
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int64>\n"
+    },
+    {
+      "description": null,
+      "name": "is_warmup_period",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        true
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "is_waiting_for_resume",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "viewmodel_offset_z",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        -2.0,
+        -1.5,
+        -1.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "utility_damage_this_round",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "ducking",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "is_burst_mode",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "match_end_count",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "is_silencer_on",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false,
+        true
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "is_freeze_period",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "warmup_period_start",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        50.53125
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "is_terrorist_timeout",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "is_technical_timeout",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "round_start_time",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        3.390625
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "total_rounds_played",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "is_game_restart?",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        true
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "name",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        "Azazel",
+        "SYNDICATE | \u041f\u0421\u0418\u0425",
+        "Save.Mazaalai",
+        "YG VAN",
+        "salim.shady"
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Utf8>\n"
+    }
+  ],
+  "stats": {
+    "file_count": 2849,
+    "partition": {
+      "demo_sample": {
+        "median_rows_per_demo": 1136670.0,
+        "partition_column": "datetime_creation",
+        "partition_value": "2026_01_01_00_00_00",
+        "sampling": {
+          "demo_count": 50,
+          "files_in_partition": 133,
+          "files_sampled": 11,
+          "max_demos": 100,
+          "method": "sampled_files_demo_counts"
+        }
+      },
+      "median_rows_per_partition": {
+        "datetime_creation": 625492830.0
+      }
+    },
+    "row_count": 17762920750,
+    "total_bytes": 505296254044
+  },
+  "storage_type": "delta"
+}

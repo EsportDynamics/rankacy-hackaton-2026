@@ -1,0 +1,224 @@
+{
+  "constraints": [],
+  "generated_on": "2026-02-11",
+  "identity": {
+    "location": "/storage1/public/delta_tables/bronze/round_end_bronze",
+    "name": "round_end_bronze",
+    "version": 118
+  },
+  "keys_hints": {
+    "basis": "sample_only",
+    "confidence": "low",
+    "possible_primary_keys": [
+      "tick",
+      "round"
+    ]
+  },
+  "lineage": {
+    "delta_history": [
+      {
+        "engineInfo": "Apache-Spark/4.0.1 Delta-Lake/4.0.1",
+        "isBlindAppend": true,
+        "isolationLevel": "SnapshotIsolation",
+        "operation": "VACUUM END",
+        "operationMetrics": {
+          "numDeletedFiles": "173",
+          "numVacuumedDirectories": "30"
+        },
+        "operationParameters": {
+          "status": "COMPLETED"
+        },
+        "readVersion": 117,
+        "timestamp": 1770626831472,
+        "txnId": "4624fbb7-829f-4765-95b0-1cecd42651ca",
+        "version": 118
+      }
+    ],
+    "delta_metadata": {
+      "delta.deletedFileRetentionDuration": "interval 3 days",
+      "delta.logRetentionDuration": "interval 3 days"
+    },
+    "delta_version": 118,
+    "location": "/storage1/public/delta_tables/bronze/round_end_bronze"
+  },
+  "notes": [],
+  "partitioning": [
+    "datetime_creation"
+  ],
+  "quality": {
+    "missingness_sample": {},
+    "notes": [],
+    "sample_min_max": {
+      "demo_id": {
+        "max": "fffae4cb-f8fa-4572-99ac-8f57b57b\u007f",
+        "min": "000f539b-945b-4bae-9a65-a40ae5e5",
+        "source": "global_metadata"
+      },
+      "reason": {
+        "max": "time_ran_out",
+        "min": "bomb_defused",
+        "source": "global_metadata"
+      },
+      "round": {
+        "max": 31,
+        "min": 2,
+        "source": "global_metadata"
+      },
+      "tick": {
+        "max": 232367,
+        "min": 2515,
+        "source": "global_metadata"
+      },
+      "winner": {
+        "max": "T",
+        "min": "CT",
+        "source": "global_metadata"
+      }
+    }
+  },
+  "sampling": {
+    "method": "head",
+    "redaction": true,
+    "rows_requested": 5,
+    "rows_returned": 5,
+    "sample_rows": [
+      {
+        "demo_id": "[REDACTED_ID]",
+        "reason": "t_killed",
+        "round": 2,
+        "tick": 3960,
+        "winner": "CT"
+      },
+      {
+        "demo_id": "[REDACTED_ID]",
+        "reason": "t_killed",
+        "round": 3,
+        "tick": 10515,
+        "winner": "CT"
+      },
+      {
+        "demo_id": "[REDACTED_ID]",
+        "reason": "ct_killed",
+        "round": 4,
+        "tick": 16816,
+        "winner": "T"
+      },
+      {
+        "demo_id": "[REDACTED_ID]",
+        "reason": "t_killed",
+        "round": 5,
+        "tick": 23417,
+        "winner": "CT"
+      },
+      {
+        "demo_id": "[REDACTED_ID]",
+        "reason": "bomb_defused",
+        "round": 6,
+        "tick": 29125,
+        "winner": "CT"
+      }
+    ]
+  },
+  "schema": [
+    {
+      "description": null,
+      "name": "demo_id",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        "[REDACTED_ID]"
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Utf8>\n"
+    },
+    {
+      "description": null,
+      "name": "datetime_creation",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Utf8>\n"
+    },
+    {
+      "description": null,
+      "name": "tick",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        3960,
+        10515,
+        16816,
+        23417,
+        29125
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "winner",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        "CT",
+        "T"
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Utf8>\n"
+    },
+    {
+      "description": null,
+      "name": "reason",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        "bomb_defused",
+        "ct_killed",
+        "t_killed"
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Utf8>\n"
+    },
+    {
+      "description": null,
+      "name": "round",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    }
+  ],
+  "stats": {
+    "file_count": 29,
+    "partition": {
+      "demo_sample": {
+        "median_rows_per_demo": 20.0,
+        "partition_column": "datetime_creation",
+        "partition_value": "__ALL_PARTITIONS__",
+        "sampling": {
+          "method": "full_table_demo_counts"
+        }
+      },
+      "median_rows_per_partition": {
+        "datetime_creation": 10354.0
+      }
+    },
+    "row_count": 293916,
+    "total_bytes": 2001974
+  },
+  "storage_type": "delta"
+}

@@ -1,0 +1,530 @@
+{
+  "constraints": [],
+  "generated_on": "2026-02-11",
+  "identity": {
+    "location": "/storage1/public/delta_tables/bronze/bomb_beginplant_bronze",
+    "name": "bomb_beginplant_bronze",
+    "version": 120
+  },
+  "keys_hints": {
+    "basis": "sample_only",
+    "confidence": "low",
+    "possible_primary_keys": [
+      "tick",
+      "user_X",
+      "user_yaw",
+      "user_pitch",
+      "user_Z",
+      "user_Y"
+    ]
+  },
+  "lineage": {
+    "delta_history": [
+      {
+        "engineInfo": "Apache-Spark/4.0.1 Delta-Lake/4.0.1",
+        "isBlindAppend": true,
+        "isolationLevel": "SnapshotIsolation",
+        "operation": "VACUUM END",
+        "operationMetrics": {
+          "numDeletedFiles": "175",
+          "numVacuumedDirectories": "30"
+        },
+        "operationParameters": {
+          "status": "COMPLETED"
+        },
+        "readVersion": 119,
+        "timestamp": 1770626784039,
+        "txnId": "122457d8-8867-4765-916a-b85e7118ae36",
+        "version": 120
+      }
+    ],
+    "delta_metadata": {
+      "delta.deletedFileRetentionDuration": "interval 3 days",
+      "delta.logRetentionDuration": "interval 3 days"
+    },
+    "delta_version": 120,
+    "location": "/storage1/public/delta_tables/bronze/bomb_beginplant_bronze"
+  },
+  "notes": [],
+  "partitioning": [
+    "datetime_creation"
+  ],
+  "quality": {
+    "missingness_sample": {},
+    "notes": [],
+    "sample_min_max": {
+      "demo_id": {
+        "max": "fffae4cb-f8fa-4572-99ac-8f57b57b\u007f",
+        "min": "000f539b-945b-4bae-9a65-a40ae5e5",
+        "source": "global_metadata"
+      },
+      "site": {
+        "max": 174,
+        "min": 171,
+        "source": "global_metadata"
+      },
+      "tick": {
+        "max": 230536,
+        "min": 2775,
+        "source": "global_metadata"
+      },
+      "user_X": {
+        "max": 1263.9892578125,
+        "min": -1743.951171875,
+        "source": "global_metadata"
+      },
+      "user_Y": {
+        "max": 2855.970703125,
+        "min": 0.0,
+        "source": "global_metadata"
+      },
+      "user_Z": {
+        "max": 178.546875,
+        "min": 0.0,
+        "source": "global_metadata"
+      },
+      "user_active_weapon_ammo": {
+        "max": 0,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "user_flash_duration": {
+        "max": 5.332866668701172,
+        "min": 0.0,
+        "source": "global_metadata"
+      },
+      "user_health": {
+        "max": 100,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "user_is_in_reload": {
+        "max": false,
+        "min": false,
+        "source": "sample"
+      },
+      "user_item_def_idx": {
+        "max": 49,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "user_pitch": {
+        "max": 88.99990844726562,
+        "min": -88.9999008178711,
+        "source": "global_metadata"
+      },
+      "user_steamid": {
+        "max": 76561199843381552,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "user_team_num": {
+        "max": 2,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "user_yaw": {
+        "max": 179.99862670898438,
+        "min": -179.9993133544922,
+        "source": "global_metadata"
+      }
+    }
+  },
+  "sampling": {
+    "method": "head",
+    "redaction": true,
+    "rows_requested": 5,
+    "rows_returned": 5,
+    "sample_rows": [
+      {
+        "demo_id": "[REDACTED_ID]",
+        "site": 174,
+        "tick": 4475,
+        "user_X": -1695.8720703125,
+        "user_Y": 2556.2509765625,
+        "user_Z": 7.6630859375,
+        "user_active_weapon_ammo": 0,
+        "user_flash_duration": 0.0,
+        "user_health": 30,
+        "user_inventory": [
+          59,
+          4,
+          49
+        ],
+        "user_is_in_reload": false,
+        "user_item_def_idx": 49,
+        "user_pitch": 10.14862060546875,
+        "user_steamid": 76561198357367773,
+        "user_team_num": 2,
+        "user_yaw": 6.2958526611328125
+      },
+      {
+        "demo_id": "[REDACTED_ID]",
+        "site": 173,
+        "tick": 15331,
+        "user_X": 1229.333984375,
+        "user_Y": 2561.03125,
+        "user_Z": 99.19140625,
+        "user_active_weapon_ammo": 0,
+        "user_flash_duration": 0.0,
+        "user_health": 32,
+        "user_inventory": [
+          505,
+          4,
+          7,
+          45,
+          49
+        ],
+        "user_is_in_reload": false,
+        "user_item_def_idx": 49,
+        "user_pitch": 9.57183837890625,
+        "user_steamid": 76561198329632519,
+        "user_team_num": 2,
+        "user_yaw": -118.42060089111328
+      },
+      {
+        "demo_id": "[REDACTED_ID]",
+        "site": 174,
+        "tick": 26796,
+        "user_X": -1684.0322265625,
+        "user_Y": 2540.92578125,
+        "user_Z": 7.5234375,
+        "user_active_weapon_ammo": 0,
+        "user_flash_duration": 0.0,
+        "user_health": 100,
+        "user_inventory": [
+          505,
+          4,
+          7,
+          45,
+          44,
+          49,
+          43
+        ],
+        "user_is_in_reload": false,
+        "user_item_def_idx": 49,
+        "user_pitch": 8.55560302734375,
+        "user_steamid": 76561198329632519,
+        "user_team_num": 2,
+        "user_yaw": -8.349945068359375
+      },
+      {
+        "demo_id": "[REDACTED_ID]",
+        "site": 174,
+        "tick": 37132,
+        "user_X": -1393.0576171875,
+        "user_Y": 2769.2177734375,
+        "user_Z": 17.5859375,
+        "user_active_weapon_ammo": 0,
+        "user_flash_duration": 0.0,
+        "user_health": 88,
+        "user_inventory": [
+          522,
+          4,
+          43,
+          46,
+          49,
+          60
+        ],
+        "user_is_in_reload": false,
+        "user_item_def_idx": 49,
+        "user_pitch": 5.718048095703125,
+        "user_steamid": 76561199067462167,
+        "user_team_num": 2,
+        "user_yaw": -53.81446838378906
+      },
+      {
+        "demo_id": "[REDACTED_ID]",
+        "site": 173,
+        "tick": 42741,
+        "user_X": 1249.9384765625,
+        "user_Y": 2601.1171875,
+        "user_Z": 127.03125,
+        "user_active_weapon_ammo": 0,
+        "user_flash_duration": 0.0,
+        "user_health": 100,
+        "user_inventory": [
+          516,
+          4,
+          49,
+          7
+        ],
+        "user_is_in_reload": false,
+        "user_item_def_idx": 49,
+        "user_pitch": 27.2845458984375,
+        "user_steamid": 76561198257664865,
+        "user_team_num": 2,
+        "user_yaw": -155.509765625
+      }
+    ]
+  },
+  "schema": [
+    {
+      "description": null,
+      "name": "demo_id",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        "[REDACTED_ID]"
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Utf8>\n"
+    },
+    {
+      "description": null,
+      "name": "datetime_creation",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Utf8>\n"
+    },
+    {
+      "description": null,
+      "name": "tick",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        4475,
+        15331,
+        26796,
+        37132,
+        42741
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "user_flash_duration",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0.0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "user_health",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        30,
+        32,
+        88,
+        100
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "site",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        173,
+        174
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "user_X",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        -1695.8720703125,
+        -1684.0322265625,
+        -1393.0576171875,
+        1229.333984375,
+        1249.9384765625
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "user_item_def_idx",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        49
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "user_yaw",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        -155.509765625,
+        -118.42060089111328,
+        -53.81446838378906,
+        -8.349945068359375,
+        6.2958526611328125
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "user_inventory",
+      "nested_fields": [
+        {
+          "description": null,
+          "name": "element",
+          "nested_fields": [],
+          "nullable": true,
+          "sample_values": [],
+          "sensitivity": null,
+          "stats": {},
+          "type": "arro3.core.DataType<Int32>\n"
+        }
+      ],
+      "nullable": true,
+      "sample_values": [
+        "[505, 4, 7, 45, 44, 49, 43]",
+        "[505, 4, 7, 45, 49]",
+        "[516, 4, 49, 7]",
+        "[522, 4, 43, 46, 49, 60]",
+        "[59, 4, 49]"
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<List(Field { name: \"element\", data_type: Int32, nullable: true, dict_id: 0, dict_is_ordered: false, metadata: {} })>\n"
+    },
+    {
+      "description": null,
+      "name": "user_pitch",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        5.718048095703125,
+        8.55560302734375,
+        9.57183837890625,
+        10.14862060546875,
+        27.2845458984375
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "user_team_num",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        2
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "user_Z",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        7.5234375,
+        7.6630859375,
+        17.5859375,
+        99.19140625,
+        127.03125
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "user_steamid",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        76561198257664865,
+        76561198329632519,
+        76561198357367773,
+        76561199067462167
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int64>\n"
+    },
+    {
+      "description": null,
+      "name": "user_active_weapon_ammo",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        0
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "user_is_in_reload",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        false
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Boolean>\n"
+    },
+    {
+      "description": null,
+      "name": "user_Y",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        2540.92578125,
+        2556.2509765625,
+        2561.03125,
+        2601.1171875,
+        2769.2177734375
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    }
+  ],
+  "stats": {
+    "file_count": 29,
+    "partition": {
+      "demo_sample": {
+        "median_rows_per_demo": 12.0,
+        "partition_column": "datetime_creation",
+        "partition_value": "__ALL_PARTITIONS__",
+        "sampling": {
+          "method": "full_table_demo_counts"
+        }
+      },
+      "median_rows_per_partition": {
+        "datetime_creation": 5912.0
+      }
+    },
+    "row_count": 168007,
+    "total_bytes": 6279948
+  },
+  "storage_type": "delta"
+}

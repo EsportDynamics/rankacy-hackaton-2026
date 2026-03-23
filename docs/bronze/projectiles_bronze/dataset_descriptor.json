@@ -1,0 +1,336 @@
+{
+  "constraints": [],
+  "generated_on": "2026-02-11",
+  "identity": {
+    "location": "/storage1/public/delta_tables/bronze/projectiles_bronze",
+    "name": "projectiles_bronze",
+    "version": 145
+  },
+  "keys_hints": {
+    "basis": "sample_only",
+    "confidence": "low",
+    "possible_primary_keys": [
+      "proj_z",
+      "proj_y",
+      "proj_x",
+      "proj_entid"
+    ]
+  },
+  "lineage": {
+    "delta_history": [
+      {
+        "engineInfo": "Apache-Spark/4.0.1 Delta-Lake/4.0.1",
+        "isBlindAppend": true,
+        "isolationLevel": "SnapshotIsolation",
+        "operation": "VACUUM END",
+        "operationMetrics": {
+          "numDeletedFiles": "190",
+          "numVacuumedDirectories": "30"
+        },
+        "operationParameters": {
+          "status": "COMPLETED"
+        },
+        "readVersion": 144,
+        "timestamp": 1770626856079,
+        "txnId": "b62fd0be-5da2-4baa-87fd-f7380e514e56",
+        "version": 145
+      }
+    ],
+    "delta_metadata": {
+      "delta.deletedFileRetentionDuration": "interval 3 days",
+      "delta.logRetentionDuration": "interval 3 days"
+    },
+    "delta_version": 145,
+    "location": "/storage1/public/delta_tables/bronze/projectiles_bronze"
+  },
+  "notes": [],
+  "partitioning": [
+    "datetime_creation"
+  ],
+  "quality": {
+    "missingness_sample": {},
+    "notes": [
+      "High cardinality identifier-like column: proj_entid"
+    ],
+    "sample_min_max": {
+      "demo_id": {
+        "max": "fffae4cb-f8fa-4572-99ac-8f57b57b\u007f",
+        "min": "000f539b-945b-4bae-9a65-a40ae5e5",
+        "source": "global_metadata"
+      },
+      "proj_entid": {
+        "max": 511,
+        "min": 66,
+        "source": "global_metadata"
+      },
+      "proj_owner_steamid": {
+        "max": 76561199845094497,
+        "min": 0,
+        "source": "global_metadata"
+      },
+      "proj_type": {
+        "max": "CWeaponXM1014",
+        "min": "CAK47",
+        "source": "global_metadata"
+      },
+      "proj_x": {
+        "max": 8195.65625,
+        "min": -7791.28125,
+        "source": "global_metadata"
+      },
+      "proj_y": {
+        "max": 8252.6875,
+        "min": -7377.53125,
+        "source": "global_metadata"
+      },
+      "proj_z": {
+        "max": 1681.59375,
+        "min": -6352.65625,
+        "source": "global_metadata"
+      },
+      "tick": {
+        "max": 232141,
+        "min": 1,
+        "source": "global_metadata"
+      }
+    }
+  },
+  "sampling": {
+    "method": "head",
+    "redaction": true,
+    "rows_requested": 5,
+    "rows_returned": 5,
+    "sample_rows": [
+      {
+        "demo_id": "[REDACTED_ID]",
+        "proj_entid": 454,
+        "proj_owner_steamid": 76561198087936437,
+        "proj_smoke_voxel_data": [],
+        "proj_type": "[REDACTED_ID]",
+        "proj_x": -1293.90625,
+        "proj_y": 2313.96875,
+        "proj_z": 9.15625,
+        "tick": 58952
+      },
+      {
+        "demo_id": "[REDACTED_ID]",
+        "proj_entid": 320,
+        "proj_owner_steamid": 76561198297358006,
+        "proj_smoke_voxel_data": [],
+        "proj_type": "[REDACTED_ID]",
+        "proj_x": 1263.9375,
+        "proj_y": 1948.09375,
+        "proj_z": 90.9375,
+        "tick": 8025
+      },
+      {
+        "demo_id": "[REDACTED_ID]",
+        "proj_entid": 181,
+        "proj_owner_steamid": 76561199251033523,
+        "proj_smoke_voxel_data": [],
+        "proj_type": "[REDACTED_ID]",
+        "proj_x": -269.21875,
+        "proj_y": 1412.6875,
+        "proj_z": -26.375,
+        "tick": 8026
+      },
+      {
+        "demo_id": "[REDACTED_ID]",
+        "proj_entid": 242,
+        "proj_owner_steamid": 76561198297358006,
+        "proj_smoke_voxel_data": [],
+        "proj_type": "[REDACTED_ID]",
+        "proj_x": 1666.375,
+        "proj_y": 1843.9375,
+        "proj_z": 0.4375,
+        "tick": 8026
+      },
+      {
+        "demo_id": "[REDACTED_ID]",
+        "proj_entid": 457,
+        "proj_owner_steamid": 76561199072192210,
+        "proj_smoke_voxel_data": [],
+        "proj_type": "[REDACTED_ID]",
+        "proj_x": -1709.875,
+        "proj_y": 1971.125,
+        "proj_z": -3.0,
+        "tick": 8026
+      }
+    ]
+  },
+  "schema": [
+    {
+      "description": null,
+      "name": "demo_id",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        "[REDACTED_ID]"
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Utf8>\n"
+    },
+    {
+      "description": null,
+      "name": "datetime_creation",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Utf8>\n"
+    },
+    {
+      "description": null,
+      "name": "tick",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        8025,
+        8026,
+        58952
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "proj_owner_steamid",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        76561198087936437,
+        76561198297358006,
+        76561199072192210,
+        76561199251033523
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int64>\n"
+    },
+    {
+      "description": null,
+      "name": "proj_type",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        "[REDACTED_ID]"
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Utf8>\n"
+    },
+    {
+      "description": null,
+      "name": "proj_z",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        -26.375,
+        -3.0,
+        0.4375,
+        9.15625,
+        90.9375
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "proj_y",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        1412.6875,
+        1843.9375,
+        1948.09375,
+        1971.125,
+        2313.96875
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "proj_x",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        -1709.875,
+        -1293.90625,
+        -269.21875,
+        1263.9375,
+        1666.375
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Float32>\n"
+    },
+    {
+      "description": null,
+      "name": "proj_entid",
+      "nested_fields": [],
+      "nullable": true,
+      "sample_values": [
+        181,
+        242,
+        320,
+        454,
+        457
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<Int32>\n"
+    },
+    {
+      "description": null,
+      "name": "proj_smoke_voxel_data",
+      "nested_fields": [
+        {
+          "description": null,
+          "name": "element",
+          "nested_fields": [],
+          "nullable": true,
+          "sample_values": [],
+          "sensitivity": null,
+          "stats": {},
+          "type": "arro3.core.DataType<Int32>\n"
+        }
+      ],
+      "nullable": true,
+      "sample_values": [
+        "[]"
+      ],
+      "sensitivity": null,
+      "stats": {},
+      "type": "arro3.core.DataType<List(Field { name: \"element\", data_type: Int32, nullable: true, dict_id: 0, dict_is_ordered: false, metadata: {} })>\n"
+    }
+  ],
+  "stats": {
+    "file_count": 86,
+    "partition": {
+      "demo_sample": {
+        "median_rows_per_demo": 146298.5,
+        "partition_column": "datetime_creation",
+        "partition_value": "2026_01_01_00_00_00",
+        "sampling": {
+          "demo_count": 100,
+          "files_in_partition": 3,
+          "files_sampled": 3,
+          "max_demos": 100,
+          "method": "sampled_files_demo_counts"
+        }
+      },
+      "median_rows_per_partition": {
+        "datetime_creation": 76130521.0
+      }
+    },
+    "row_count": 2169347474,
+    "total_bytes": 12022253180
+  },
+  "storage_type": "delta"
+}
