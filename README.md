@@ -38,46 +38,20 @@ Open the notebooks under [`examples/`](examples/) (VS Code / Cursor / Jupyter).
 
 ## Data layout (Parquet)
 
-Notebooks resolve paths with [`examples/bronze_io.py`](examples/bronze_io.py). Three layouts are supported.
+Notebooks resolve paths with [`examples/bronze_io.py`](examples/bronze_io.py).
 
-### A. Warehouse (folder per table)
+### Data root (many demos)
 
-**`BRONZE_DATA_ROOT`** = parent of table directories named like the docs (`ticks_bronze`, `player_death_bronze`, …). Often includes Hive-style **`datetime_creation=...`** folders under each table:
-
-```text
-BRONZE_DATA_ROOT/
-  ticks_bronze/
-    datetime_creation=.../
-      part-....parquet
-  player_death_bronze/
-    ...
-```
-
-### B. Hackaton prep root (many demos)
-
-**`BRONZE_DATA_ROOT`** = parent of many **`/<demo-uuid>/bronze/`** trees (no demo id in the env path). In each notebook, set **`DEMO_ID`** to the folder UUID (same value as the `demo_id` column). Use `list_prep_demo_folder_ids()` from [`bronze_io.py`](examples/bronze_io.py) or the printed sample in the quickstart cell to pick ids. For several demos, loop over a list of ids in your own code.
+**`BRONZE_DATA_ROOT`** = parent of many **`/<demo-uuid>/`** trees. In each notebook, set **`DEMO_ID`** to the folder UUID (same value as the `demo_id` column). Use `list_prep_demo_folder_ids()` from [`bronze_io.py`](examples/bronze_io.py) or the printed sample in the quickstart cell to pick ids. For several demos, loop over a list of ids in your own code.
 
 ```text
-.../hackaton_prep/
-  <demo-uuid-1>/bronze/*.parquet
-  <demo-uuid-2>/bronze/*.parquet
-  ...
-```
-
-### C. Hackaton single demo (flat `bronze/`)
-
-**`BRONZE_DATA_ROOT`** = one **per-demo** folder that contains **`bronze/`**, or the **`bronze`** directory itself. Filenames look like `*_ticks.parquet`, `*_event_round_start.parquet`, etc. **`DEMO_ID`** in the notebook can stay `None`; it will be inferred from the data when possible.
-
-```text
-.../hackaton_prep/<demo-uuid>/
+.../data/<demo-uuid>/
   bronze/
     bronze_<demo-uuid>_..._ticks.parquet
     ...
   demo/
     <match>.dem
 ```
-
-A symlink or read-only mount is fine as long as the resolved path matches one of the layouts above.
 
 > [!TIP]
 > **CS2 `.dem` files** can live anywhere convenient; use the CS2 client’s demo UI to play them. Keep a note of which `demo_id` in the tables corresponds to which file if you need to cross-check visually.
